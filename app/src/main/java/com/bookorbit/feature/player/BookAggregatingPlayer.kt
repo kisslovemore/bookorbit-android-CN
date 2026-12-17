@@ -162,7 +162,7 @@ class BookAggregatingPlayer(
             ?: currentMediaItem?.mediaMetadata?.extras ?: return emptyList()
         val starts = extras.getDoubleArray(EXTRA_CHAPTER_STARTS_SEC) ?: return emptyList()
         val titles = extras.getStringArray(EXTRA_CHAPTER_TITLES)
-        return starts.mapIndexed { i, s -> ResolvedChapter(titles?.getOrNull(i) ?: "Chapter ${i + 1}", s) }
+        return starts.mapIndexed { i, s -> ResolvedChapter(titles?.getOrNull(i) ?: "第 ${i + 1} 章", s) }
             .takeIf { it.size >= 2 } ?: emptyList()
     }
 

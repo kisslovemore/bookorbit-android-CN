@@ -107,7 +107,7 @@ private fun AuthorList(authors: LazyPagingItems<AuthorSummary>, onSelect: (Autho
                 ) {
                     Text(author.name, style = MaterialTheme.typography.bodyLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     Text(
-                        "${author.bookCount} ${if (author.bookCount == 1) "book" else "books"}",
+                        "${author.bookCount} 本书",
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )

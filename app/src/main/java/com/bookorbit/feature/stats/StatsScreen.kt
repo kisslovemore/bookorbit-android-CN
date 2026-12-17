@@ -224,9 +224,9 @@ private fun formatSeconds(seconds: Long): String {
     val h = seconds / 3600
     val m = (seconds % 3600) / 60
     return when {
-        h > 0 -> "${h}h ${m}m"
-        m > 0 -> "${m}m"
-        seconds > 0 -> "<1m"
-        else -> "0m"
+        h > 0 -> "${h}小时${m}分"
+        m > 0 -> "${m}分"
+        seconds > 0 -> "<1分"
+        else -> "0分"
     }
 }

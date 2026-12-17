@@ -1,5 +1,20 @@
 # BookOrbit — Android (native)
 
+> ### 简体中文版 · 汉化版本 `v0.9.0-zh.1`
+>
+> 本仓库是 [deranjer/bookorbit-android](https://github.com/deranjer/bookorbit-android) 的**简体中文汉化分支**，
+> 基于上游 `main`（v0.9.0）构建，界面已全量中文化。
+>
+> - 新增 `app/src/main/res/values-zh-rCN/strings.xml` 与 `plurals.xml`：约 470 条界面字符串、9 组复数资源全量翻译
+> - 默认 `app/src/main/res/values/{strings.xml,plurals.xml}` 同步改为简体中文，非中文系统同样显示中文，不依赖系统 locale
+> - 播放器、听书统计、书籍详情、下载、作者、系列、阅读器、网络层及 Android Auto 中的硬编码英文一并中文化
+> - 术语统一：界面中的「高亮」统一为「**高亮标记**」，避免与文字加亮混淆
+> - 保留不译：BookOrbit 品牌名、ISBN、AMOLED、KOReader、Kobo、Apple Watch、MB/GB/KB 等单位及示例 URL
+>
+> 构建方式与上游一致：`./gradlew :app:assembleDebug`（`full` 含 Google Cast，`fdroid` 不含）。
+> 本项目遵循 **AGPL-3.0**，作为上游作品的修改版本分发，对应源码即本仓库。
+>
+
 ## No longer maintained
 
 This project will no longer be maintained. I am ending development because BookOrbit's server

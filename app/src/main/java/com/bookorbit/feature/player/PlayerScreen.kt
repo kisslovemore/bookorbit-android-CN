@@ -378,7 +378,7 @@ private fun SkipIcon(seconds: Int, forward: Boolean) {
     Box(contentAlignment = Alignment.Center) {
         Icon(
             Icons.Filled.Replay,
-            contentDescription = if (forward) "Skip forward $seconds seconds" else "Skip back $seconds seconds",
+            contentDescription = if (forward) "快进 $seconds 秒" else "后退 $seconds 秒",
             modifier = Modifier.graphicsLayer { scaleX = if (forward) -1f else 1f },
         )
         Text(seconds.toString(), fontSize = 9.sp, fontWeight = FontWeight.Bold)

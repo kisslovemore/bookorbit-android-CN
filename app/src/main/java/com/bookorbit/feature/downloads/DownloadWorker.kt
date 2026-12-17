@@ -102,7 +102,7 @@ class DownloadWorker @AssistedInject constructor(
 
         val files = BookFiles.downloadableFiles(book)
         if (files.isEmpty()) {
-            dao.updateFailure(bookId, DownloadStatus.FAILED.name, "This book has no files available to download.")
+            dao.updateFailure(bookId, DownloadStatus.FAILED.name, "这本书没有可下载的文件。")
             return Result.failure()
         }
 
@@ -171,7 +171,7 @@ class DownloadWorker @AssistedInject constructor(
             if (runAttemptCount < MAX_ATTEMPTS - 1) {
                 return Result.retry()
             }
-            val reason = "Failed while ${stage.replace('_', ' ')}: ${cause.javaClass.simpleName}" +
+            val reason = "在「${stage.replace('_', ' ')}」阶段失败：${cause.javaClass.simpleName}" +
                 (cause.message?.let { " ($it)" } ?: "")
             dao.updateFailure(bookId, DownloadStatus.FAILED.name, reason)
             return Result.failure()

@@ -5,7 +5,7 @@ import com.bookorbit.core.model.BookFileRef
 import com.bookorbit.core.model.BookFiles
 
 /** Title used for the synthetic range covering audio before the first real chapter. */
-const val INTRO_TITLE = "Intro"
+const val INTRO_TITLE = "开篇"
 
 /** Chapter resolved to absolute seconds across the whole book. */
 data class ResolvedChapter(val title: String, val startSec: Double)
@@ -132,9 +132,9 @@ object PlaybackQueue {
         val h = s / 3600
         val m = (s % 3600) / 60
         return when {
-            h > 0 -> "${h}h ${m}m"
-            m > 0 -> "${m}m"
-            else -> "${s}s"
+            h > 0 -> "${h}小时${m}分"
+            m > 0 -> "${m}分"
+            else -> "${s}秒"
         }
     }
 }

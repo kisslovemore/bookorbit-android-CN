@@ -1,0 +1,34 @@
+<resources>
+    <plurals name="home_streak_days">
+        <item quantity="one">%d 天</item>
+        <item quantity="other">%d 天</item>
+    </plurals>
+    <plurals name="bookdrop_msg_applied_fetched">
+        <item quantity="one">已对 %d 个文件应用获取到的元数据</item>
+        <item quantity="other">已对 %d 个文件应用获取到的元数据</item>
+    </plurals>
+    <plurals name="bookdrop_msg_duplicates">
+        <item quantity="one">（%d 个重复）</item>
+        <item quantity="other">（%d 个重复）</item>
+    </plurals>
+    <plurals name="rsearch_first_n">
+        <item quantity="one">第一个匹配（共 %d 个）</item>
+        <item quantity="other">前 %d 个匹配</item>
+    </plurals>
+    <plurals name="rsearch_n">
+        <item quantity="one">%d 个匹配</item>
+        <item quantity="other">%d 个匹配</item>
+    </plurals>
+    <plurals name="lib_book_count">
+        <item quantity="one">%d 本书</item>
+        <item quantity="other">%d 本书</item>
+    </plurals>
+    <plurals name="detail_in_collections">
+        <item quantity="one">在 %d 个合集中</item>
+        <item quantity="other">在 %d 个合集中</item>
+    </plurals>
+    <plurals name="settings_downloads_summary">
+        <item quantity="one">%1$d 本书，%2$s</item>
+        <item quantity="other">%1$d 本书，%2$s</item>
+    </plurals>
+</resources>

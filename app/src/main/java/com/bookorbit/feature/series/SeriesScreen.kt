@@ -90,7 +90,7 @@ fun SeriesBooksScreen(
 }
 
 internal fun seriesSubtitle(series: SeriesSummary): String =
-    "${series.readCount}/${series.bookCount} read" +
+    "已读 ${series.readCount}/${series.bookCount}" +
         if (series.authors.isNotEmpty()) " · ${series.authors.joinToString(", ")}" else ""
 
 @Composable

@@ -23,9 +23,9 @@ class BaseUrlInterceptor @Inject constructor(
     override fun intercept(chain: Interceptor.Chain): Response {
         val original = chain.request()
         val server = session.serverUrl
-            ?: throw IOException("No server URL configured")
+            ?: throw IOException("未配置服务器地址")
         val base = "$server/api/v1/".toHttpUrlOrNull()
-            ?: throw IOException("Invalid server URL: $server")
+            ?: throw IOException("服务器地址无效：$server")
 
         val newUrl = base.newBuilder()
             .addEncodedPathSegments(original.url.encodedPath.trimStart('/'))

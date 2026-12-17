@@ -82,11 +82,11 @@ object AutoBrowseTree {
         /** "Chapters · <book title>" */
         val chaptersOf: (bookTitle: String) -> String,
         val audiobooks: String = "",
-        val byTitle: String = "By title",
-        val byAuthor: String = "By author",
-        val bySeries: String = "By series",
-        val unknownAuthor: String = "Unknown author",
-        val bookCount: (Int) -> String = { "$it books" },
+        val byTitle: String = "按书名",
+        val byAuthor: String = "按作者",
+        val bySeries: String = "按系列",
+        val unknownAuthor: String = "未知作者",
+        val bookCount: (Int) -> String = { "$it 本书" },
         val titleRange: (String, String) -> String = { first, last -> "$first – $last" },
     )
 

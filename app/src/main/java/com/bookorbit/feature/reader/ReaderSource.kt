@@ -30,13 +30,13 @@ class ReaderSource @Inject constructor(
 
     /** Resolve the foliate-readable file for a book to a local file. */
     suspend fun resolve(book: BookDetail): ResolvedFile {
-        val ref = BookFiles.readableFile(book) ?: throw IllegalStateException("This book has no readable file.")
+        val ref = BookFiles.readableFile(book) ?: throw IllegalStateException("这本书没有可读取的文件。")
         return resolveFile(book, ref)
     }
 
     /** Resolve the PDF file for a book to a local file (native PDF reader). */
     suspend fun resolvePdf(book: BookDetail): ResolvedFile {
-        val ref = BookFiles.pdfFile(book) ?: throw IllegalStateException("This book has no PDF file.")
+        val ref = BookFiles.pdfFile(book) ?: throw IllegalStateException("这本书没有 PDF 文件。")
         return resolveFile(book, ref)
     }
 

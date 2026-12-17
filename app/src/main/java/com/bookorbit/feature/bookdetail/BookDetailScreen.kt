@@ -637,7 +637,7 @@ private fun formatDuration(seconds: Double): String {
     val total = seconds.toLong()
     val h = total / 3600
     val m = (total % 3600) / 60
-    return if (h > 0) "${h}h ${m}m" else "${m}m"
+    return if (h > 0) "${h}小时${m}分" else "${m}分"
 }
 
 @Composable
